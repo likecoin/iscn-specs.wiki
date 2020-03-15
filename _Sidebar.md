@@ -1,4 +1,4 @@
 - [Home](https://github.com/likecoin/iscn-specs/wiki)
 - [ISP](https://github.com/likecoin/iscn-specs/wiki/ISCN-Specification-Proposal)
-  - [Draft](https://github.com/likecoin/iscn-specs/wiki/ISCN-Specification-Proposal-%EF%BC%8D-Draft
+  - [Draft](https://github.com/likecoin/iscn-specs/wiki/ISCN-Specification-Proposal-%EF%BC%8D-Draft)
   - [Final](https://github.com/likecoin/iscn-specs/wiki/ISCN-Specification-Proposal-%EF%BC%8D-Final)
