@@ -1,1 +1,1 @@
-Draft
+- [ISP 1: International Standard Content Number Objectives](https://github.com/likecoin/iscn-specs/wiki/ISP-1:-International-Standard-Content-Number-Objectives)
