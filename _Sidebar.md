@@ -1,4 +1,6 @@
 - [Home](https://github.com/likecoin/iscn-specs/wiki)
 - [ISP](https://github.com/likecoin/iscn-specs/wiki/ISCN-Specification-Proposal)
   - [Draft](https://github.com/likecoin/iscn-specs/wiki/ISCN-Specification-Proposal-%EF%BC%8D-Draft)
+    - [ISP 1](https://github.com/likecoin/iscn-specs/wiki/ISP-1:-International-Standard-Content-Number-Objectives)
+    - [ISP 2](https://github.com/likecoin/iscn-specs/wiki/ISP-2:-ISCN-core-metadata-specification)
   - [Final](https://github.com/likecoin/iscn-specs/wiki/ISCN-Specification-Proposal-%EF%BC%8D-Final)
