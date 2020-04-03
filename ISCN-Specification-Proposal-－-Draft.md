@@ -1,2 +1,3 @@
 - [ISP 1: International Standard Content Number Objectives](https://github.com/likecoin/iscn-specs/wiki/ISP-1:-International-Standard-Content-Number-Objectives)
 - [ISP 2: ISCN core metadata specification](https://github.com/likecoin/iscn-specs/wiki/ISP-2:-ISCN-core-metadata-specification)
+- [ISP 3: ISCN stakeholder metadata specification](https://github.com/likecoin/iscn-specs/wiki/ISP-3:-ISCN-stakeholder-metadata-specification)
