@@ -3,6 +3,7 @@ ISP: 2
 Title: ISCN core metadata specification
 Status: Draft
 Created: 2020-03-26
+Edited: 2020-04-15
 ```
 
 ## Motivation
@@ -17,7 +18,7 @@ ISCN uses [JSON](https://www.json.org/) as encodings of the data, and the schema
 
 Property|Occurs|Expected Type|Description
 --|--|--|--
-version|1|Number|This is the version number of the ISCN schema, currently is ***1***, and will increase if the new version is proposed.
+context|1|URL|The context should be an URL to the schema definition, to be confirmed when this proposal is in the final stage.
 id|1|String|This is the identifier of ISCN, and it is in the format:<br>`<registry-code>/<unique-id>[/<edition>]`<br><br>`registry-code`: The reserved code for a [registry](#registry).<br>`unique-id`: Any string contains alphanumeric and hyphens which is `[a-z][A-Z][0-9]-`,  provided that is unique within the given [registry](#registry).<br>`edition`: Once the digital content is registered, the edition counts as **1**. When there is any update later, the edition number will go up one by one. Whenever the edition is going up, the `registry-code` and `unique-id` must keep the same. Otherwise, it is an invalid ISCN. The edition is optional, and if it does not provide, it means the latest edition.<br><br>For example:<br>`1/abc-xyz-123`: Latest edition of the ID `abc-xyz-123` and from registry 1<br>`2/music-010-1234/3`: Edition 3 of the ID `music-010-1234` and from registry 2.
 timestamp |1|DateTime|The timestamp of the creation or the modification of the ISCN record. It should be a human-readable DateTime and recommends to use ISO 8601.
 edition|1|Number|Once the digital content is registered, the edition counts as **1**. When there is any update later, the edition number will go up one by one.
