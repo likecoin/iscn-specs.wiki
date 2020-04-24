@@ -23,8 +23,8 @@ id|1|String|This is the identifier of ISCN, and it is in the format:<br>`<regist
 timestamp |1|DateTime|The timestamp of the creation or the modification of the ISCN record. It should be a human-readable DateTime and recommends to use ISO 8601.
 version|1|Number|Once the digital content is registered, the version counts as **1**. When there is any update later, the version number will go up one by one.
 parent|0<sup>*</sup>~1|[Linked Data](#linked-data)|The link to the previous version of the ISCN record which means the `registry-code` and `unique-id` in ISCN ID must be same. Otherwise, it counts as an invalid ISCN record.<br><br>*\* Only if the version is **1**, otherwise parent must be linked.*
-license|1|[Linked Data](#linked-data)|The link to the legal documentation of the license. (Define in the coming proposal.)
-stakeholder|1|[Linked Data](#linked-data)|The link to an array of information of stakeholders. (Define in the coming proposal.)
+rights|1|[Linked Data](#linked-data)|The link to the information of intellectual property rights. (Define in the coming proposal.)
+stakeholders|1|[Linked Data](#linked-data)|The link to an array of information of stakeholders. (Define in the coming proposal.)
 content|1|[Linked Data](#linked-data)|The link to the content metadata. (Define in the coming proposal.)
 
 ### Registry
