@@ -3,7 +3,7 @@ ISP: 2
 Title: ISCN core metadata specification
 Status: Draft
 Created: 2020-03-26
-Edited: 2020-04-15
+Edited: 2020-04-25
 ```
 
 ## Motivation
