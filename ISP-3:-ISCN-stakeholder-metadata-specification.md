@@ -3,6 +3,7 @@ ISP: 3
 Title: ISCN stakeholder metadata specification
 Status: Draft
 Created: 2020-04-02
+Edited: 2020-06-17
 ```
 
 ## Motivation
@@ -20,14 +21,14 @@ The [Stakeholders](#stakeholders) holds a list of stakeholders and defines the r
 Property|Occurs|Expected Type|Description
 --|--|--|--
 context|1|URL|The context should be an URL to the schema definition, to be confirmed when this proposal is in the final stage.
-stakeholders|1|Array of [StakeholderInfo](#stakeholderinfo)|An array of [StakeHolderInfo](#stakeholderinfo), the sum of sharing **MUST** be 1.
+stakeholders|1|Array of [StakeholderInfo](#stakeholderinfo)|An array of [StakeholderInfo](#stakeholderinfo).
 
 ##### StakeholderInfo
 Property|Occurs|Expected Type|Description
 --|--|--|--
 type|1|String|The type is one of the following:<br><ul><li>`Creator`</li><li>`Contributor`</li><li>`Editor`</li><li>`Publisher`</li><li>`FootprintStakeholder`</li></ul>
 stakeholder|1|Linked Data to [Entity](#entity)|A linked data to the [Entity](#entity) that describes the stakeholder.
-sharing|1|Decimal|The hint on the ratio of the profit-sharing, the value is in the range [0.0, 1.0], and the sum of `sharing` **MUST** be 1 inside [Stakeholders](#stakeholders).
+sharing|1|Decimal|The hint on the weighting of the profit-sharing, the value is an arbitrary non-negative integer. The ratio of the weightings among all stakeholders can be a reference for the profit-sharing distribution.
 footprint|0~1<sup>*</sup>|ISCN \| URI|An ISCN id or any valid URI that link to the underlying work of the digital content.<br><br>*\* If the `type` is `FootprintStakeholder`, the `footprint` property must be provided and link back to the underlying work.*
 
 #### Entity
