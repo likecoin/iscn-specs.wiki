@@ -28,7 +28,7 @@ Property|Occurs|Expected Type|Description
 --|--|--|--
 type|1|String|The type is one of the following:<br><ul><li>`Creator`</li><li>`Contributor`</li><li>`Editor`</li><li>`Publisher`</li><li>`FootprintStakeholder`</li></ul>
 stakeholder|1|Linked Data to [Entity](#entity)|A linked data to the [Entity](#entity) that describes the stakeholder.
-sharing|1|Decimal|The hint on the weighting of the profit-sharing, the value is an arbitrary non-negative integer. The ratio of the weightings among all stakeholders can be a reference for the profit-sharing distribution.
+sharing|1|Number|The hint on the weighting of the profit-sharing, the value is an arbitrary non-negative integer. The ratio of the weightings among all stakeholders can be a reference for the profit-sharing distribution.
 footprint|0~1<sup>*</sup>|ISCN \| URI|An ISCN id or any valid URI that link to the underlying work of the digital content.<br><br>*\* If the `type` is `FootprintStakeholder`, the `footprint` property must be provided and link back to the underlying work.*
 
 #### Entity
