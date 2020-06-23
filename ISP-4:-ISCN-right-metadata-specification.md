@@ -1,8 +1,9 @@
 ```
 ISP: 4
 Title: ISCN right metadata specification
-Status: Draft
+Status: Final
 Created: 2020-04-06
+Edited: 2020-06-24
 ```
 
 ## Motivation
