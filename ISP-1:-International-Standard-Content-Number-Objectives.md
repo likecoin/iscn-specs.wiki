@@ -1,8 +1,9 @@
 ```
 ISP: 1
 Title: International Standard Content Number Objectives
-Status: Draft
+Status: Final
 Created: 2020-03-16
+Edited: 2020-06-24
 ```
 
 ## Motivation
