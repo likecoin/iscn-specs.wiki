@@ -1,9 +1,9 @@
 ```
 ISP: 5
 Title: ISCN content metadata specification
-Status: Draft
+Status: Final
 Created: 2020-04-08
-Edited: 2020-04-25
+Edited: 2020-06-24
 ```
 
 ## Motivation
