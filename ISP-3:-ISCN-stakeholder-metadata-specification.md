@@ -1,9 +1,9 @@
 ```
 ISP: 3
 Title: ISCN stakeholder metadata specification
-Status: Draft
+Status: Final
 Created: 2020-04-02
-Edited: 2020-06-17
+Edited: 2020-06-24
 ```
 
 ## Motivation
